@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #d91f1d;
+    /* 🔹 Mario Red */
+    color: #fff;
+    text-align: center;
+}
+
+header {
+    background-image: url('img-main/header-bg.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100px;
+    background-color: #d91f1d;
+    /* 🔹 Mario red */
+    padding: 100px;
+    margin-top: 40px;
+    display: block;
+    color: #fff;
+}
+
+
+
+/* 🔹 Add custom Mario font */
+@font-face {
+    font-family: 'SuperMario';
+    src: url('fonts/SuperMario256.ttf') format('truetype');
+}
+
+h1 {
+    font-family: 'SuperMario', sans-serif;
+    font-size: 1.8rem;
+    margin-bottom: 0px;
+    color: white;
+}
+
+h2 {
+    font-family: 'SuperMario', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 0px;
+    color: white;
+}
+
+h3 {
+    font-size: 1.2rem;
+    font-weight: bold
+}
+
+/* 🔹 Featured Movie Poster */
+.featured-movie img,
+.snack img,
+.drink img,
+.music img,
+.movie img {
+    width: 300px;
+    max-width: 90%;
+    /* Will shrink to fit screen */
+    border-radius: 15px;
+    margin: 20px auto;
+    display: block;
+}
+
+.end img {
+    width: 50px;
+    max-width: 20%;
+    /* Adjusts on small screens */
+    display: block;
+    margin: 40px auto;
+}
+
+.section-separator img {
+    width: 100%;
+    max-width: 200px;
+    margin: 20px auto;
+    display: block;
+    padding: 50px;
+}
+
+/* 🔹 Section General Style */
+section {
+    background-color: #d91f1d;
+    /* Mario Red */
+    padding: 0px;
+    width: 80%;
+    color: white;
+    /* Make text readable */
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* 🔹 Date Style */
+.date {
+    font-size: 1.2rem;
+    color: white;
+    font-weight: bold;
+}
+
+/* 🔹 Footer Style */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    font-size: 0.9rem;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #ffcc00;
+    /* Mario yellow */
+    color: #333;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.read-more:hover {
+    background-color: #ffdd33;
+    transform: scale(1.05);
+}
